@@ -81,5 +81,35 @@
       },
       "prop_peak_before_after": [22.12, 20.715]
     }
+  },
+  "snow_globe_false_rejection": {
+    "frame": 49,
+    "mouth_anchor": [371.11, 413.58],
+    "former_box": [
+      206,
+      419,
+      512,
+      750
+    ],
+    "former_peak_tile_xy": [371, 419],
+    "former_peak_tile_mae": 47.25,
+    "limit": 18,
+    "full_frames": 303,
+    "checked_prop_frames": 25,
+    "corrected_prop_peak": 5.2,
+    "audio_correlation": 0.99997
+  },
+  "speech_cache_experiment": {
+    "kind": "Отдельный локальный повтор после согласования, без повторной передачи в мессенджер.",
+    "local_seconds_to_verified_video_original": 151.252,
+    "local_seconds_to_verified_video_experiment": 59.258,
+    "warmup_seconds_before_timer": 8.074,
+    "changed_phrase_seconds": 45.924,
+    "same_verified_wav_bytes": true,
+    "normal_qa_passed": true,
+    "live_voice_process_seconds": 131.535,
+    "live_approval_to_operator_preview_seconds": 164.186,
+    "drafts_seconds": [26.416, 33.123],
+    "human_input_and_approval_before_preview_seconds": 349.5
   }
 }
