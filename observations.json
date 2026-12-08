@@ -3,6 +3,21 @@
   "date": "2026-12-08",
   "fps": 30,
   "size": [720, 1280],
+  "final_video_restoration_pilot": {
+    "scene":"traveler-lantern","model":"SeedVR2-7B Sharp INT8 convrot","seed":42,"scale":1,
+    "runtime":"stable-diffusion.cpp da1c031, Ryzen 7 8845HS, CPU, 8 threads",
+    "window_frames":9,"source_fps":30,"one_window_seconds":0.3,
+    "timing":"Отдельный запуск процесса с загрузкой локальных весов, обработкой и записью массива RGB. Скачивание, нарезка и проверка отдельно.",
+    "whole_scene":{"frames":[74,82],"source_size":[720,1280],"model_size":[288,512],"wall_seconds":444.36,
+      "peak_rss_gib":10.20,"observation":"На уменьшенном полном плане по сравнению с таким же уменьшенным входом модель усилила насыщенность одежды и на 82-м кадре заменила видимый светлый ряд зубов тёмной улыбкой. Полная открытка в 720p в этом опыте не обрабатывалась."},
+    "face":{"source":"обезличенная озвученная открытка","frames":[74,82],"native_crop_xywh":[224,288,224,224],
+      "wall_seconds":156.88,"peak_rss_gib":8.06,"speech_opening_correlation_original_raw_blend20":[0.99315,0.98566,0.99376],
+      "pause_dark_area_px_original_raw_blend20":[0.5,175.5,1.0],"pause_frames":2,
+      "observation":"При полном весе модель меняет блики глаз и границы зубов. Линия закрытых губ видна. Затемнение измеряется относительно исходной нейтральной мордочки."},
+    "lantern":{"source":"ранний немой дубль с дефектом","frames":[82,90],"native_crop_xywh":[400,496,256,352],
+      "wall_seconds":271.29,"peak_rss_gib":8.12,"aligned_roof_rgb_mae_original_raw_blend20":[22.247,24.967,22.086],
+      "observation":"После совмещения по жёсткому корпусу сравнили крышку с принятым мастер-дублем. При полном весе металл резче, но на кадре 86 остаются размазанные и двойные кромки."}
+  },
   "continuous_take_pilot": {
     "action":"Мишка опускает мешок к снежинке на торте, в одном плане с кухней.",
     "seconds":0.8, "motion_generation":"один совместный проход по полному плану",
