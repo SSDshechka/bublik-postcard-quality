@@ -3,6 +3,15 @@
   "date": "2026-12-08",
   "fps": 30,
   "size": [720, 1280],
+  "continuous_take_pilot": {
+    "action":"Мишка опускает мешок к снежинке на торте, в одном плане с кухней.",
+    "seconds":0.8, "motion_generation":"один совместный проход по полному плану",
+    "native_fps":50, "native_step_seconds":0.02, "decoded_size":[256,448],
+    "model_frames_including_padding":41, "master_frames":40, "distinct_decoded_master_frames":40,
+    "delivery_fps":30, "delivery_frames":24, "export_size":[720,1280],
+    "elapsed_seconds":279.14, "backend":"CPU",
+    "evidence_limit":"Техническая проба частоты и временной непрерывности. На 20-секундной сцене визуальный выигрыш отдельно не измерялся."
+  },
   "hat_units": "p95 межкадрового сдвига текстуры в пикселях в координатах головы. Контраст — нижний дециль среднего модуля лапласиана в проверяемой зоне.",
   "props_units": "Пиковый межкадровый перепад в зоне реквизита. Значения сравнимы внутри одной пары; зоны различаются между сценами.",
   "lantern_rejected_iteration": {
