@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "date": "2026-12-08",
+  "fps": 30,
+  "size": [720, 1280],
+  "hat_units": "p95 межкадрового сдвига текстуры в пикселях в координатах головы. Контраст — нижний дециль среднего модуля лапласиана в проверяемой зоне.",
+  "props_units": "Пиковый межкадровый перепад в зоне реквизита. Значения сравнимы внутри одной пары; зоны различаются между сценами.",
+  "lantern_rejected_iteration": {
+    "cuff_p95": [0.938, 1.271],
+    "cable_contrast_floor": [8.645, 6.563],
+    "verdict": "Отклонено. На отвороте движение стало сильнее, вязка потеряла контраст."
+  },
+  "scenes": {
+    "snow-fort": {
+      "master_sha256": "349ca670e82d25c26bf3b5c7c9948388aa32ebdb6d6084bf976b5ccc48ab5dd1",
+      "hat_before": {
+        "cables": {"p95_speed": 1.071, "p99_speed": 1.941, "p10_contrast": 11.168},
+        "cuff": {"p95_speed": 0.736, "p99_speed": 1.226, "p10_contrast": 7.587},
+        "pompom": {"p95_speed": 1.584, "p99_speed": 2.568, "p10_contrast": 7.971}
+      },
+      "hat_after": {
+        "cables": {"p95_speed": 0.475, "p99_speed": 0.578, "p10_contrast": 13.17},
+        "cuff": {"p95_speed": 0.468, "p99_speed": 0.629, "p10_contrast": 8.255},
+        "pompom": {"p95_speed": 0.786, "p99_speed": 1.266, "p10_contrast": 7.929}
+      },
+      "prop_peak_before_after": [21.962, 20.973]
+    },
+    "snowflake-cake": {
+      "master_sha256": "b65590e06ee9594a30ed1eab9b0474b197eb285d1ec94687b1e67e7f6f90629b",
+      "hat_before": {
+        "cables": {"p95_speed": 1.238, "p99_speed": 2.387, "p10_contrast": 9.946},
+        "cuff": {"p95_speed": 0.98, "p99_speed": 1.494, "p10_contrast": 6.825},
+        "pompom": {"p95_speed": 2.245, "p99_speed": 3.955, "p10_contrast": 6.465}
+      },
+      "hat_after": {
+        "cables": {"p95_speed": 0.507, "p99_speed": 0.652, "p10_contrast": 10.016},
+        "cuff": {"p95_speed": 0.38, "p99_speed": 0.53, "p10_contrast": 7.651},
+        "pompom": {"p95_speed": 1.124, "p99_speed": 1.736, "p10_contrast": 6.307}
+      },
+      "prop_peak_before_after": [22.684, 20.797]
+    },
+    "traveler-lantern": {
+      "master_sha256": "0ad8de3833d8d80562fac6af65bc99d85aadb3692d6f5f5ded86089383226158",
+      "hat_before": {
+        "cables": {"p95_speed": 1.584, "p99_speed": 2.449, "p10_contrast": 8.645},
+        "cuff": {"p95_speed": 0.938, "p99_speed": 1.336, "p10_contrast": 5.62},
+        "pompom": {"p95_speed": 1.631, "p99_speed": 3.525, "p10_contrast": 7.206}
+      },
+      "hat_after": {
+        "cables": {"p95_speed": 0.69, "p99_speed": 0.843, "p10_contrast": 11.132},
+        "cuff": {"p95_speed": 0.568, "p99_speed": 0.803, "p10_contrast": 8.74},
+        "pompom": {"p95_speed": 0.886, "p99_speed": 1.052, "p10_contrast": 7.886}
+      },
+      "prop_peak_before_after": [22.22994613647461, 18.82732582092285]
+    },
+    "ribbon-letter": {
+      "master_sha256": "e1a0c1997161f3f15f211db5e350984fc10fa0143a23cf5630e9d23d7279c802",
+      "hat_before": {
+        "cables": {"p95_speed": 1.156, "p99_speed": 2.037, "p10_contrast": 8.903},
+        "cuff": {"p95_speed": 0.831, "p99_speed": 1.401, "p10_contrast": 6.083},
+        "pompom": {"p95_speed": 1.684, "p99_speed": 3.0, "p10_contrast": 6.63}
+      },
+      "hat_after": {
+        "cables": {"p95_speed": 0.515, "p99_speed": 0.647, "p10_contrast": 9.748},
+        "cuff": {"p95_speed": 0.392, "p99_speed": 0.484, "p10_contrast": 7.325},
+        "pompom": {"p95_speed": 1.061, "p99_speed": 1.374, "p10_contrast": 6.179}
+      },
+      "prop_peak_before_after": [19.033, 11.127]
+    },
+    "snow-globe": {
+      "master_sha256": "176a6b8dd9a1b746ac6a84cd41f9f9012e7dc569696075fce3a55130dc2a98ab",
+      "hat_before": {
+        "cables": {"p95_speed": 1.017, "p99_speed": 1.606, "p10_contrast": 9.655},
+        "cuff": {"p95_speed": 0.734, "p99_speed": 1.014, "p10_contrast": 7.278},
+        "pompom": {"p95_speed": 1.527, "p99_speed": 2.198, "p10_contrast": 7.587}
+      },
+      "hat_after": {
+        "cables": {"p95_speed": 0.51, "p99_speed": 0.611, "p10_contrast": 11.004},
+        "cuff": {"p95_speed": 0.376, "p99_speed": 0.443, "p10_contrast": 8.736},
+        "pompom": {"p95_speed": 0.734, "p99_speed": 4.07, "p10_contrast": 8.383}
+      },
+      "prop_peak_before_after": [22.12, 20.715]
+    }
+  }
+}
