@@ -111,5 +111,10 @@
     "live_approval_to_operator_preview_seconds": 164.186,
     "drafts_seconds": [26.416, 33.123],
     "human_input_and_approval_before_preview_seconds": 349.5
+  },
+  "production_release_smoke": {
+    "date":"2026-12-08", "status":"active", "masters":5, "frames_per_master":480, "size":[720,1280], "fps":30,
+    "verified_demo_exports":5, "frames_per_export":303, "same_nonpersonal_recording":true,
+    "wall_seconds_per_export_from_approved_wav":[9.03,9.25], "bounds":"минимум и максимум пяти штатных локальных прогонов", "decoded_audio_correlation":0.99997
   }
 }
