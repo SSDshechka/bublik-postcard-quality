@@ -1,4 +1,104 @@
 {
+"bells_stable_windows_20261211": {
+    "model": "LTX-2.5 Distilled 22B Q4_K_M",
+    "device": "Radeon 780M Vulkan",
+    "size": [
+      576,
+      1024
+    ],
+    "fps": 30,
+    "export_frames": 300,
+    "seconds": 10,
+    "windows": [
+      81,
+      81,
+      81,
+      65,
+      65
+    ],
+    "opening_reused": true,
+    "continuation_history_states": 3,
+    "timed_wall_s": 7818.7,
+    "continuation_wall_s": [
+      1487.4,
+      1472.9,
+      1188.7,
+      1171.4
+    ],
+    "cooling_s": 0,
+    "display_4101_count": 0,
+    "verified": "FFmpeg full decode, 300 H.264 frames and matching SHA-256. Motion boundaries at 81,145,209,257; decode boundaries at 80,160,240. No visible jump in reviewed regions. Rapid opening wave shows motion softness; mouth opens into a smile near 8–9 seconds before speech is applied.",
+    "master_sha256": "ad4daf45491d0e6eb01e59460b7e2d17a78522a53ca36e882ca5b073caa6f26e",
+    "example": "examples/bells-10s-seam.jpg"
+  },
+  "bells_10s_no_cooling_20261211": {
+    "model": "LTX-2.5 Distilled 22B Q4_K_M",
+    "backend": "Vulkan / Radeon 780M",
+    "native_size": [
+      576,
+      1024
+    ],
+    "fps": 30,
+    "seed": 683109,
+    "native_frames": 305,
+    "planned_export_frames": 300,
+    "temporal_windows": 1,
+    "planned_cooling": false,
+    "start_local": "10:04:31 MSK",
+    "windows_display_4101_local": "10:08:07 MSK",
+    "elapsed_to_recovery_s_approx": 216,
+    "pinned_memory_warnings": 6,
+    "completed_sampler_steps": 0,
+    "video_exported": false,
+    "outcome": "Windows recovered the display driver during the first sampler step. The sampler remained alive after recovery and was stopped by the operator. No checkpoint. The time to the display event is distinct from the later process exit. This test cannot distinguish memory pressure, driver defect and kernel timeout."
+  },
+  "radeon_driver_review_20261211": {
+    "environment": "Ryzen 7 8845HS / Radeon 780M, Windows 10 22H2; Adrenalin 26.11.2, display driver 32.0.32029.2010",
+    "observed": "The Windows System log recorded Display 4101 three seconds before the failed 601-frame worker exited. Four pinned-memory warnings preceded Vulkan device loss. The event establishes a driver recovery, not its root cause.",
+    "published_support": "AMD listed 26.11.2 WHQL for the 8845HS and Windows 10. Separate 26.20.25.01 release notes document VK_AMDX_multi_level_acceleration_structure for ray tracing. 26.12.1 Polaris/Vega targets different GPUs. No reviewed release documents this LTX failure as fixed.",
+    "sources": [
+      "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-8000-series/amd-ryzen-7-8845hs.html",
+      "https://www.amd.com/en/resources/support-articles/release-notes/RN-RAD-WIN-26-20-25-01-EXPANDED-VLK-SUPPORT.html",
+      "https://www.amd.com/en/resources/support-articles/release-notes/RN-RAD-WIN-26-12-1-polaris-vega.html",
+      "https://learn.microsoft.com/en-us/windows-hardware/drivers/display/timeout-detection-and-recovery"
+    ]
+  },
+  "bells_single_window_20261211": {
+    "model": "LTX-2.5 Distilled 22B Q4_K_M",
+    "backend": "Vulkan / Radeon 780M",
+    "native_size": [
+      576,
+      1024
+    ],
+    "fps": 30,
+    "seed": 683109,
+    "baseline": {
+      "frames": 81,
+      "seconds": 2.7,
+      "sampler_checkpoints": 4,
+      "sampler_stage_wall_seconds": [
+        332.62,
+        334.83,
+        309.39,
+        335.53
+      ],
+      "saved_latent_sha256": "33b241e61bee78b28ea9c7700a8b250d6de3be23d3614af4d9612c0e538b5222",
+      "sha256": "a7717be8ee11325cb5ab286dcec1d9622f20a50e25c272784a3250d05a0c467f"
+    },
+    "experiment": {
+      "native_frames": 601,
+      "planned_export_frames": 600,
+      "temporal_windows": 1,
+      "completed_sampler_steps": 0,
+      "first_sampler_process_wall_s": 120.52,
+      "warnings_before_fault": 4,
+      "warning": "Failed to allocate pinned memory",
+      "terminal_error": "vk::Queue::submit: ErrorDeviceLost",
+      "video_exported": false
+    },
+    "review": "Only the short control is available. The first full-window sampler process exited before writing its first checkpoint. The warning sequence does not establish the root cause or a maximum usable context length. An end-to-end speed or quality comparison was not possible.",
+    "example": "examples/bells-window-control.jpg"
+  },
   "schema": 1,
   "date": "2026-12-08",
   "fps": 30,

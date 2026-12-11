@@ -1,0 +1,322 @@
+{
+  "01": {
+    "title": "Снежная крепость",
+    "location": "Великий Устюг",
+    "mood": "Озорство",
+    "scene": "A pillowy snow fort in a fir forest outside Veliky Ustyug at pearl-blue dusk. A funny tiny snowman with a green bucket sits off to the viewer's right. Our bear cradles one tennis-ball-sized snowball in his screen-right paw at his waist, ready for a gentle underhand toss; opposite paw open in balance. Side-lit glittering powder, amber festive cabin lights in the distance.",
+    "action": "He bends his broad elbow, lifts the snowball, and tosses it in a small visible falling arc onto the unoccupied snow wall beside the little snowman. A little puff of powder lands. Paw relaxes. Playful smiling eyes return to lens.",
+    "seed": 685000,
+    "image": "images/01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "sha256": "9841ce8fbe7204e548f13ed592b2de9f83abeb1cc3fd70c2be9dc5b8a9bc7cc0",
+    "landmarks_576x1024": [
+      [
+        259,
+        291
+      ],
+      [
+        353,
+        299
+      ],
+      [
+        306,
+        319
+      ],
+      [
+        305,
+        349
+      ]
+    ]
+  },
+  "02": {
+    "title": "Торт со снежинкой",
+    "location": "Тула",
+    "mood": "Гордость",
+    "scene": "Christmas bakery in a Tula timber house, amber oven light, frost ferns on a cobalt window, gingerbread houses and scarlet berries. A modest white cake on a green ceramic footed stand in front of the bear. He holds one small parchment piping cone with both plush paws, pointed just above the cake; face visible. Woven Christmas apron over the familiar floral sweatshirt, red beanie, scarf carefully tucked; soft warm buttercream with incomplete raised snowflake.",
+    "action": "He guides the piping cone slowly across the cake and squeezes one final short ivory branch onto its snowflake, releases pressure and lifts the tip cleanly, then lifts his proud eyes to the child.",
+    "seed": 685001,
+    "image": "images/02.png",
+    "source_size": [
+      948,
+      1659
+    ],
+    "sha256": "2c1c7558e68711af21e32b6e899db6c180fc9026b10ae015ed86f99a55f921a0",
+    "landmarks_576x1024": [
+      [
+        227,
+        261
+      ],
+      [
+        318,
+        267
+      ],
+      [
+        276,
+        290
+      ],
+      [
+        275,
+        319
+      ]
+    ]
+  },
+  "03": {
+    "title": "Огонёк для путника",
+    "location": "Мурманск",
+    "mood": "Тихое восхищение",
+    "scene": "A snowy clearing on a low Kola hillside above Murmansk, a ribbon of mint aurora and stars in a navy sky, distant tiny harbor lights in soft focus. Beside a little trail of warm lights our bear is seated on a thick snow-dusted log; his plump paw grips the thick brass handle of a small electric amber camping lantern at his side. Pink auroral and golden practical light wraps the same fluffy fur. Plenty of face detail.",
+    "action": "He raises the glowing electric lantern from lap to chest level very gently, wrist and handle bearing its weight, then holds it steady for the viewer. Aurora drifts independently overhead, tiny breath cloud fades sideways.",
+    "seed": 681920,
+    "image": "images/03.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "sha256": "5e6fcd4634c5a7d071c923673a16a08440a4c4975add13050cc4640d432ec849",
+    "landmarks_576x1024": [
+      [
+        222,
+        293
+      ],
+      [
+        315,
+        298
+      ],
+      [
+        271,
+        319
+      ],
+      [
+        271,
+        349
+      ]
+    ]
+  },
+  "04": {
+    "title": "Первый след",
+    "location": "Берег Байкала",
+    "mood": "Любопытство",
+    "scene": "Snowy safe shoreline trail on the shore of Lake Baikal near Olkhon. Blue ice hummocks in the far distance and a warmly lit wooden lakeside cabin, sunlit pink dawn, tiny holiday fir with red berries. Full-body bear, both red shoes visible, middle of taking a small step on fresh powder on the shore, looking forward with gently curious eyes. Distinct old paw-shaped woodland tracks beside his boots.",
+    "action": "He takes two small careful steps along the shore toward the camera pushing powder down under each boot, arms alternate slightly for balance. He stops, notices the tiny trail and turns his eyes back to the viewer with delighted curiosity.",
+    "seed": 682410,
+    "image": "images/04.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "sha256": "0328d507314933f7c96133132554088014549fc64231b40340714cc117cfc7e6",
+    "landmarks_576x1024": [
+      [
+        254,
+        287
+      ],
+      [
+        344,
+        292
+      ],
+      [
+        299,
+        312
+      ],
+      [
+        299,
+        340
+      ]
+    ]
+  },
+  "05": {
+    "title": "Письмо с ленточкой",
+    "location": "Вологда",
+    "mood": "Нежность",
+    "scene": "Snowy wooden courtyard in Vologda, warm parcels and evergreen decorations. The bear holds the single cream envelope with its red ribbon in front of his waist, both paws visible and his face clear.",
+    "action": "He guides his tied envelope into the brass slot with the left paw, releases it, then touches his scarf over his heart and looks affectionately at the child. The empty paw withdraws visibly and stays clear of his face.",
+    "seed": 685004,
+    "image": "images/05.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "sha256": "1e90ee269befea40881e4ee3c85bcdf2bb86e695d2c91336fd19bfc47ca128e4",
+    "landmarks_576x1024": [
+      [
+        215,
+        271
+      ],
+      [
+        308,
+        276
+      ],
+      [
+        265,
+        298
+      ],
+      [
+        265,
+        327
+      ]
+    ]
+  },
+  "06": {
+    "title": "Игрушка из соломки",
+    "location": "Кижи",
+    "mood": "Бережная радость",
+    "scene": "Covered porch of a Karelian log house on Kizhi island, soft silhouette of timber domes far beyond the snowy lake. An intimate Christmas fir occupies the viewer's left side, at paw height. The bear pinches the short red hanging loop of one eight-pointed handmade straw star, near a free twig. Warm amber Christmas lights and deep green needles softly reflected in his eyes.",
+    "action": "With a careful twist of his wrist he places the star's red loop over the lowest fir twig, lets go and lowers his paw. The branch bends and the little star swings once and settles. He keeps a warm, affectionate gaze to camera.",
+    "seed": 685005,
+    "image": "images/06.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "sha256": "968da89b235611cb33901dafc7c439b0590d76e68bcca1a4455fc7044c894796",
+    "landmarks_576x1024": [
+      [
+        281,
+        299
+      ],
+      [
+        373,
+        313
+      ],
+      [
+        326,
+        329
+      ],
+      [
+        323,
+        357
+      ]
+    ]
+  },
+  "07": {
+    "title": "Театр на ярмарке",
+    "location": "Нижний Новгород",
+    "mood": "Игривое удивление",
+    "scene": "A small Russian holiday folk puppet theatre at Nizhny Novgorod fair. Honey-colored wood, burgundy velvet side curtains, warm footlights, blue snowy twilight in the distance. Our bear is the presenter visible from hips up beside a tabletop puppet stage. He holds a clearly wooden little golden fox on a short wooden rod, kept far below and to the right of his face. The tiny fox has a teal scarf. An audience child's viewpoint, no people in shot.",
+    "action": "The bear bobs the fox puppet up from behind the little curtain twice with two distinct wrist gestures. He pauses when the fox tilts towards him, then his eyebrows lift towards the viewer in playful surprise. His face remains still during the greeting.",
+    "seed": 685006,
+    "image": "images/07.png",
+    "source_size": [
+      948,
+      1659
+    ],
+    "sha256": "06ac06f43287d263b4aca27b063fd93d240053783c1ae8eb95ab622514083608",
+    "landmarks_576x1024": [
+      [
+        180,
+        321
+      ],
+      [
+        277,
+        328
+      ],
+      [
+        232,
+        347
+      ],
+      [
+        231,
+        379
+      ]
+    ]
+  },
+  "08": {
+    "title": "Хрустальный шар",
+    "location": "Казань",
+    "mood": "Мечтательность",
+    "scene": "Inside a little vintage toy workshop in Kazan at blue hour. Through a frosted arched window soft silhouettes of the white Kremlin wall and distant spires, far out of focus. Lit from the side in warm copper and deep teal. Our bear supports a small heirloom crystal SNOW GLOBE on a wooden base at chest height, fully below the cream muzzle. Tiny evergreen forest inside the globe, little white flecks already suspended. Both broad paws curve under the base.",
+    "action": "The bear gently tilts the snow globe and brings it upright onto the wooden worktop, keeping both paws on the base. Snow drifts inside the globe as he raises his dreamy gaze to camera. Reflections slide only across the glass.",
+    "seed": 685007,
+    "image": "images/08.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "sha256": "78d6511030bd06f73871d402d993c6e2e3ef8d37136c0e2e4d3958736c8651fb",
+    "landmarks_576x1024": [
+      [
+        247,
+        276
+      ],
+      [
+        345,
+        282
+      ],
+      [
+        296,
+        304
+      ],
+      [
+        296,
+        335
+      ]
+    ]
+  },
+  "09": {
+    "title": "Бубенцы в беседке",
+    "location": "Павловск",
+    "mood": "Торжественный восторг",
+    "scene": "Snow-covered park bandstand in Pavlovsk, columns wrapped in fir, a distant frozen pond, honey-gold lamps at lilac sunset. The bear stands firmly with one small wooden sleigh-bell handle, just three golden bells tied with a green ribbon, grasped at his side. Festive red costume, hands visible and clear of the muzzle. Close enough for wet glassy catchlights and short muzzle fibers.",
+    "action": "The bear shakes the little bell handle in a three-beat flourish, two low beats and a cheerful slightly higher final beat. The loose ribbon lags behind while the bear's feet stay planted. He finishes proud and delighted, looking at the child.",
+    "seed": 683109,
+    "image": "images/09.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "sha256": "e0d78f16b827f7303e61a8c13c67dfc21a881fb594e3511b3f0e2406d7c25e87",
+    "landmarks_576x1024": [
+      [
+        256,
+        293
+      ],
+      [
+        351,
+        300
+      ],
+      [
+        303,
+        318
+      ],
+      [
+        302,
+        348
+      ]
+    ]
+  },
+  "10": {
+    "title": "Кормушка для снегиря",
+    "location": "Суздаль",
+    "mood": "Забота",
+    "scene": "A snow-covered orchard in Suzdal, weathered carved wooden bird feeder on a post, dry red rowan berries arching above, distant onion domes through peach morning mist, a tiny golden outdoor New Year garland. A plump red-breasted bullfinch perches at the far edge of the feeder. Our bear stands beside it and holds a shallow little wooden scoop of sunflower seeds above the tray. Bird and bear paws are distinctly separate.",
+    "action": "He tips a small scoop and a few seeds fall into the feeder, lowers the now-empty scoop, then stays quiet as the bullfinch hops closer. His gentle eyes meet the viewer and he blinks. The bird stays on the feeder.",
+    "seed": 685009,
+    "image": "images/10.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "sha256": "24e0c378307cedbc6c991a2426cb119743888c19e4d5d0b568e0da71a13d6f72",
+    "landmarks_576x1024": [
+      [
+        169,
+        287
+      ],
+      [
+        258,
+        293
+      ],
+      [
+        216,
+        309
+      ],
+      [
+        216,
+        339
+      ]
+    ]
+  }
+}

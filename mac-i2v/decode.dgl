@@ -1,0 +1,8 @@
+fn main() {
+    vae = load_vae("models/ltx-2.5-video-vae-conv-bf16.safetensors", family = "ltxav", backend = "metal", params_backend = "cpu")
+    motion = tensor::load("performance.npy")
+    schedule = tiling(tile_size_w = 256, tile_size_h = 256, target_overlap = 0.25, temporal_tiling = true, extra_args = "temporal_tile_frames=5,temporal_tile_overlap=2")
+    frames = vae_decode(vae, dit_to_vae_latents(vae, motion), tiling = schedule)
+    video::save("performance.avi", {frames = frames, fps_num = 30, fps_den = 1})
+    return {video = {frames = frames, fps_num = 30, fps_den = 1}}
+}

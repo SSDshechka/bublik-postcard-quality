@@ -1,0 +1,47 @@
+var {
+    width = 352
+    height = 640
+    frames = 153
+    fps = 30
+    model_file = "models/ltx-2.5-22b-distilled-transformer-Q4_K_M.gguf"
+    vae_file = "models/ltx-2.5-video-vae-conv-bf16.safetensors"
+}
+
+fn pack(video, audio) {
+    shape = tensor::shape(video)
+    count = tensor::numel(audio)
+    channels = math::ceil_div(count, shape[0] * shape[1] * shape[2])
+    tail_shape = [shape[0], shape[1], shape[2], channels, 1]
+    flat = tensor::reshape(audio, [count])
+    tail = tensor::pad(flat, [0, math::product(tail_shape) - count])
+    return tensor::concat([video, tensor::reshape(tail, tail_shape)], axis = 3)
+}
+
+fn main() {
+    vae = load_vae(vae_file, family = "ltxav", backend = "metal", params_backend = "cpu")
+    rng = make_rng("cuda", seed = 619607)
+    image = image::load("pose0.png")
+    resized = tensor::interpolate(image, size = [width,height], axes = [1,2], mode = "bilinear")
+    pixels = tensor::unsqueeze(image::to_f32(resized, channels = 3), axis = 2)
+    first = vae_to_dit_latents(vae, vae_encode(vae, pixels, rng = rng, posterior = "mode"))
+    shape = latent_shape(vae, width = width, height = height, frames = frames)
+    future = tensor::zeros([shape[0],shape[1],19,shape[3],1])
+    output_video = tensor::concat([first,future],axis=2)
+    video = tensor::concat([output_video,first],axis=2)
+    positions = ltx::video_positions(output_video,keyframe_latent_frames=1,keyframe_frame_index=0,keyframe_pixel_frames=1,fps=fps)
+    audio = tensor::load("audio.npy")
+    audio_shape = tensor::shape(audio)
+    base = pack(video, audio)
+    packed = tensor::shape(base)
+    vmask = tensor::concat([tensor::zeros(tensor::shape(first)),tensor::full(tensor::shape(future),1),tensor::zeros(tensor::shape(first))], axis=2)
+    amask = tensor::zeros([packed[0], packed[1], packed[2], packed[3] - shape[3], 1])
+    mask = tensor::concat([vmask, amask], axis = 3)
+    context = {crossattn=tensor::load("context.npy"),extra_crossattn=[tensor::load("context_audio.npy")]}
+    model = load_dit(model_file, family = "ltxav", backend = "metal", params_backend = "cpu", flash_attn_mode = "on")
+    predictor_av = predictor(model, context, audio_length = audio_shape[1], fps = fps, video_positions = positions)
+    sigmas = tensor::concat([tensor::full([1], 1), tensor::full([1], 0.99375), tensor::full([1], 0.9875), tensor::full([1], 0.98125), tensor::full([1], 0.975), tensor::full([1], 0.909375), tensor::full([1], 0.725), tensor::full([1], 0.421875), tensor::full([1], 0)], axis = 0)
+    start = add_noise(predictor_av, base, tensor::randn_like(base, rng = rng), sigma = sigmas[0])
+    sampled = sample(start, sigmas[0:5], predict = predictor_av, method = "euler", rng = rng, base = base, denoise_mask = mask, mask_input = true, finish=false)
+    tensor::save("step4.npy",sampled)
+    return {checkpoint=sampled}
+}

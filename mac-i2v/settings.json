@@ -1,0 +1,9 @@
+{
+  "width": 576, "height": 1024, "fps": 30,
+  "new_states": {"pilot":[10], "10":[10,8,8,6,6], "20":[10,8,8,8,8,8,7,6,6,6]},
+  "native_frames_per_state":8, "shared_states":3, "steps":8, "sampler":"euler",
+  "sigma":[1,0.99375,0.9875,0.98125,0.975,0.909375,0.725,0.421875,0],
+  "common":"One continuous full-scene shot from the exact supplied illustration. Locked tripod, natural movement, same bear and winter light. Both eyes meet the child. The resting cream muzzle stays a smooth continuous plush surface with jaw gently closed throughout. Convey feeling through the gaze, ears, breathing and paws. Keep the pompom, cuffs, thick forearms and paw pads consistent. Preserve each prop and the grip. No captions or lettering.",
+  "metal":{"device":"metal","parameter_storage":"cpu","mmap":true,"vram_gib":10,"sampler_host_gib":3,"encoder_host_gib":10,"threads":6},
+  "queue":["05","06","10","01","07"], "held":["04"], "finished_other_runs":["02","03","08"],"windows_in_progress":["09"]
+}
