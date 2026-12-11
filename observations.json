@@ -1,4 +1,23 @@
 {
+"bells_closed20_20261211": {
+  "model": "LTX-2.5 Distilled 22B Q4_K_M",
+  "device": "Radeon 780M Vulkan",
+  "size": [
+    576,
+    1024
+  ],
+  "fps": 30,
+  "frames": 600,
+  "prefix_frames_reused": 225,
+  "elapsed_extension_including_checks_seconds": 12138,
+  "mouth_threshold_for_this_scene_px": 52,
+  "final_mp4_prefix_peak_px": 36,
+  "final_mp4_continuation_peak_px": 0,
+  "min_nose_match_in_continuation": 0.93565,
+  "display_event_4101_during_run": 0,
+  "master_sha256": "1869dff211c932a47d787f95631879f5f3a105003b8c3a8dcb5a68a1ca1dc2ac",
+  "example": "examples/bells-20s-closed-join.jpg"
+},
 "bells_stable_windows_20261211": {
     "model": "LTX-2.5 Distilled 22B Q4_K_M",
     "device": "Radeon 780M Vulkan",
