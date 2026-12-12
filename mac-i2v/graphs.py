@@ -14,9 +14,9 @@ def quote(path):
     return json.dumps(str(path).replace("\\","/"),ensure_ascii=False)
 
 
-def encode_graph(description,models,encoder):
+def encode_graph(description,models,encoder,backend="cpu"):
     return f'''fn main() {{
-    text = load_text_encoder({quote(encoder)}, family="ltxav", backend="cpu", params_backend="cpu", projection_path={quote(models/DIT)})
+    text = load_text_encoder({quote(encoder)}, family="ltxav", backend={quote(backend)}, params_backend="cpu", projection_path={quote(models/DIT)})
     ctx = encode_prompt(text, {quote(description)}, width=576, height=1024)
     tensor::save("context.npy",ctx.crossattn)
     tensor::save("context_audio.npy",ctx.extra_crossattn[0])

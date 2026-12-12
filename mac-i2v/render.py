@@ -4,6 +4,8 @@ from contextlib import nullcontext
 import json
 import os
 from pathlib import Path
+import platform
+import subprocess
 import tempfile
 
 import numpy as np
@@ -38,8 +40,8 @@ def run(args,dest,card,models,cli,encoder):
         phase=min(3,4*i//len(lengths))
         desc=" ".join([CONFIG["common"],card["scene"],beats[phase]])
         cache=dest/f"prompt-{phase}"
-        stage(cache,"encode",encode_graph(desc,models,encoder),["context.npy","context_audio.npy"],
-              context_check,cli,args.check,cpu=True)
+        stage(cache,"encode",encode_graph(desc,models,encoder,args.encoder_device),["context.npy","context_audio.npy"],
+              context_check,cli,args.check,cpu=args.encoder_device=="cpu",encoder=True)
         if not args.check:
             fit.save(folder/"pose0.png")
             for name in ["context.npy","context_audio.npy"]:
@@ -73,8 +75,14 @@ if __name__=="__main__":
     parser.add_argument("scene",choices=cards)
     parser.add_argument("--length",choices=CONFIG["new_states"],default="pilot")
     parser.add_argument("--check",action="store_true")
+    parser.add_argument("--encoder-device",choices=["metal","cpu"],default="metal",
+                        help="Compute device for Gemma (default: metal on Apple Silicon)")
     parser.add_argument("--out",type=Path,default=ROOT/"runs")
     args=parser.parse_args()
+    if not args.check and platform.system()=="Darwin" and platform.machine()=="arm64":
+        memory=subprocess.run(["/usr/sbin/sysctl","-n","hw.memsize"],capture_output=True,text=True)
+        if memory.stdout.strip().isdigit() and int(memory.stdout)>=48*1024**3:
+            CONFIG["metal"].update(vram_gib=26,sampler_host_gib=5,encoder_host_gib=12)
     cli=Path(os.environ.get("MISHKA_CLI",ROOT/"engine/sd-cli")).resolve()
     models=Path(os.environ.get("MISHKA_MODELS",ROOT/"models")).expanduser().resolve()
     encoder=Path(os.environ.get("MISHKA_TE",models/TEXT)).expanduser().resolve()
@@ -88,8 +96,9 @@ if __name__=="__main__":
             import fcntl
             lock=(out/".lock").open("a+")
             fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
-            inputs=[ROOT/f for f in ("cards.json","beats.json","settings.json","sample.dgl","decode.dgl","graphs.py","render.py","export.py","silence.npy")]
+            inputs=[ROOT/f for f in ("cards.json","beats.json","settings.json","sample.dgl","decode.dgl","graphs.py","render.py","export.py","stages.py","silence.npy")]
             signature=dict(sources=[sha(p) for p in inputs],weights=[sha(p) for p in (models/DIT,models/VAE,encoder)],engine=sha(cli))
+            signature.update(encoder_device=args.encoder_device,metal_limits=CONFIG["metal"].copy())
             marker=out/"inputs.json"
             if marker.exists() and json.loads(marker.read_text("utf8"))!=signature:
                 raise ValueError("Inputs changed. Use --out with a fresh folder.")

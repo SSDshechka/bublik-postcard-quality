@@ -22,7 +22,7 @@ def save(path,value):
     tmp.replace(path)
 
 
-def stage(folder,name,graph,outputs,validate,cli,check=False,cpu=False):
+def stage(folder,name,graph,outputs,validate,cli,check=False,cpu=False,encoder=False):
     folder.mkdir(parents=True,exist_ok=True)
     script=folder/(name+".dgl")
     script.write_text(graph,encoding="utf8")
@@ -31,9 +31,9 @@ def stage(folder,name,graph,outputs,validate,cli,check=False,cpu=False):
     limits=CONFIG["metal"]
     cmd=[str(cli),"-M","dgl","--script",script.name,"--backend","cpu" if cpu else "metal",
          "--threads",str(limits["threads"]),"--mmap","--autodl","off","--max-ram",
-         str(limits["encoder_host_gib"] if cpu else limits["sampler_host_gib"])]
+         str(limits["encoder_host_gib"] if cpu or encoder else limits["sampler_host_gib"])]
     if not cpu:
-        cmd+=["--max-vram",f'metal={limits["vram_gib"]}',"--flash-attn","diffusion=on"]
+        cmd+=["--max-vram",f'metal={limits["vram_gib"]}',"--flash-attn","diffusion=on","--auto-fit","off","-v"]
     if check:
         subprocess.run(cmd+["--check"],cwd=folder,check=True,stdout=subprocess.DEVNULL)
         return
