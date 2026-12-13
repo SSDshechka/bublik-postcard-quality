@@ -131,8 +131,8 @@
     "title": "Письмо с ленточкой",
     "location": "Вологда",
     "mood": "Нежность",
-    "scene": "Snowy wooden courtyard in Vologda, warm parcels and evergreen decorations. The bear holds the single cream envelope with its red ribbon in front of his waist, both paws visible and his face clear.",
-    "action": "He guides his tied envelope into the brass slot with the left paw, releases it, then touches his scarf over his heart and looks affectionately at the child. The empty paw withdraws visibly and stays clear of his face.",
+    "scene": "A snowy courtyard in Vologda with warm parcels and evergreen decorations. A brass mail slot is at screen right. A single cream envelope has a red ribbon tied snugly around it. The face stays clear.",
+    "action": "He posts the tied envelope in one continuous direction through the slot. It disappears completely and the empty paw returns to his scarf.",
     "seed": 685004,
     "image": "images/05.png",
     "source_size": [
@@ -164,7 +164,7 @@
     "location": "Кижи",
     "mood": "Бережная радость",
     "scene": "Covered porch of a Karelian log house on Kizhi island, soft silhouette of timber domes far beyond the snowy lake. An intimate Christmas fir occupies the viewer's left side, at paw height. The bear pinches the short red hanging loop of one eight-pointed handmade straw star, near a free twig. Warm amber Christmas lights and deep green needles softly reflected in his eyes.",
-    "action": "With a careful twist of his wrist he places the star's red loop over the lowest fir twig, lets go and lowers his paw. The branch bends and the little star swings once and settles. He keeps a warm, affectionate gaze to camera.",
+    "action": "He slips the loop of one straw star onto the twig. The twig takes its weight before he releases the loop. The star hangs and settles around this one attachment point.",
     "seed": 685005,
     "image": "images/06.png",
     "source_size": [
@@ -228,7 +228,7 @@
     "location": "Казань",
     "mood": "Мечтательность",
     "scene": "Inside a little vintage toy workshop in Kazan at blue hour. Through a frosted arched window soft silhouettes of the white Kremlin wall and distant spires, far out of focus. Lit from the side in warm copper and deep teal. Our bear supports a small heirloom crystal SNOW GLOBE on a wooden base at chest height, fully below the cream muzzle. Tiny evergreen forest inside the globe, little white flecks already suspended. Both broad paws curve under the base.",
-    "action": "The bear gently tilts the snow globe and brings it upright onto the wooden worktop, keeping both paws on the base. Snow drifts inside the globe as he raises his dreamy gaze to camera. Reflections slide only across the glass.",
+    "action": "He looks warmly into the lens, holding the wooden base level at chest height with both paws throughout. Snow spirals around three stationary firs. A spark lights their tips, casting soft reflections onto both paws, the scarf and eyes.",
     "seed": 685007,
     "image": "images/08.png",
     "source_size": [
@@ -291,8 +291,8 @@
     "title": "Кормушка для снегиря",
     "location": "Суздаль",
     "mood": "Забота",
-    "scene": "A snow-covered orchard in Suzdal, weathered carved wooden bird feeder on a post, dry red rowan berries arching above, distant onion domes through peach morning mist, a tiny golden outdoor New Year garland. A plump red-breasted bullfinch perches at the far edge of the feeder. Our bear stands beside it and holds a shallow little wooden scoop of sunflower seeds above the tray. Bird and bear paws are distinctly separate.",
-    "action": "He tips a small scoop and a few seeds fall into the feeder, lowers the now-empty scoop, then stays quiet as the bullfinch hops closer. His gentle eyes meet the viewer and he blinks. The bird stays on the feeder.",
+    "scene": "Snowy orchard in Suzdal with a wooden bird feeder, rowan berries and onion domes at dawn. One shallow wooden scoop and one bullfinch. The bird perches on the far edge, clear of both paws. The near ledge is wide enough to support the scoop.",
+    "action": "He pours the seeds once, rests the entire scoop on the near ledge and moves his empty paw away. The bird hops closer as he looks at the viewer.",
     "seed": 685009,
     "image": "images/10.png",
     "source_size": [

@@ -1,4 +1,58 @@
 {
+"globe_m5_20261214": {
+  "scene": "08",
+  "device": "Apple M5 Pro, 48 GB, Metal",
+  "model": "LTX-2.5 Distilled 22B Q4_K_M",
+  "text_encoder": "Gemma 4 12B Q4_K_M + LTX-2.5",
+  "export_size": [
+    600,
+    1066
+  ],
+  "model_fps": 30,
+  "previous_take": {
+    "frames": 600,
+    "pre_zoom_vertical_range_px": {
+      "nose": 4.92,
+      "glass": 4.14,
+      "wood": 5.71
+    },
+    "zoom_max": 1.41,
+    "zoom_end": 1.3034,
+    "zoom_return_at_globe_center_px": 41.89
+  },
+  "pilot_A": {
+    "frame_indices": [
+      0,
+      59
+    ],
+    "method": "Размах по вертикали относительно первого кадра. Нормированная корреляция по участкам с субпиксельной оценкой. В пилоте и прошлом дубле разные интервалы и области поиска.",
+    "after_export_vertical_range_px": {
+      "glass": 0.017,
+      "wood": 0.001,
+      "nose": 0.005
+    },
+    "scope": "Первые две секунды A. Не использовать как оценку всех 20 секунд или результата B."
+  },
+  "timing_seconds": {
+    "first_step_warmup_and_concurrent_vae": 421.71,
+    "following_steps_without_competing_vae": [
+      37.6,
+      37.53,
+      37.07,
+      37.12
+    ],
+    "gemma_first_two_prompts": [
+      29.19,
+      17.94
+    ],
+    "validated_cache_copy_first_two_prompts": [
+      0.036,
+      0.033
+    ]
+  },
+  "limits": "Прогрев и конкуренция за GPU менялись одновременно. Числа не доказывают величину выигрыша от изменения очереди. Проверка кэша относится только к двум текстовым контекстам.",
+  "source": "FULL_FRAME.md"
+},
 "bells_closed20_20261211": {
   "model": "LTX-2.5 Distilled 22B Q4_K_M",
   "device": "Radeon 780M Vulkan",
